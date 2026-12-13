@@ -1,10 +1,14 @@
 # SUNSET DRIVE
 
+**[▶ PLAY NOW — Free browser game](https://cai01dev.github.io/sunset-drive/)**
+
+Play instantly in your browser. No download required.
+
 A short retro road trip. Race against the clock, dodge traffic and reach the next checkpoint across four different routes.
 
 ![Gameplay](screenshots/02-gameplay.png)
 
-## Play
+## How to play locally
 
 Open `index.html` in a modern browser, or run:
 
